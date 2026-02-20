@@ -1,0 +1,20 @@
+# Pydantic AI & Gradio Chatbot Bağımlılıkları
+# Python 3.12+ önerilir
+
+# Pydantic AI framework - Agentic workflow için
+pydantic-ai>=0.0.14
+
+# Gradio UI framework - Chat arayüzü için
+gradio>=5.9.0
+
+# OpenAI API client - LLM entegrasyonu için
+openai>=1.0.0
+
+# Ortam değişkenleri yönetimi
+python-dotenv>=1.0.0
+
+# Async HTTP client - Dependency injection için
+httpx>=0.27.0
+
+# Pydantic v2 - Veri doğrulama için (pydantic-ai ile birlikte gelir ama açıkça belirtiyoruz)
+pydantic>=2.0.0
